@@ -1,0 +1,1894 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ersin Dent - Diş Hekimi Hasan Töre ERSİN</title>
+    <meta name="description" content="Ersin Dent - Diş Hekimi Hasan Töre ERSİN. Erdemli/Mersin'de profesyonel diş hekimliği hizmetleri. İmplant, diş beyazlatma, ortodonti ve daha fazlası.">
+    <meta name="keywords" content="diş hekimi, Erdemli, Mersin, implant, diş beyazlatma, ortodonti, Ersin Dent, Hasan Töre">
+    <meta name="author" content="Ersin Dent">
+    <meta property="og:title" content="Ersin Dent - Diş Hekimi Hasan Töre ERSİN">
+    <meta property="og:description" content="Erdemli/Mersin'de profesyonel diş hekimliği hizmetleri.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <style>
+        :root {
+            --primary: #0077B6;
+            --primary-light: #00B4D8;
+            --primary-dark: #023E8A;
+            --accent: #48CAE4;
+            --white: #FFFFFF;
+            --off-white: #F8F9FA;
+            --light-gray: #E9ECEF;
+            --gray: #6C757D;
+            --dark: #212529;
+            --shadow: 0 4px 30px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 60px rgba(0,0,0,0.12);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--dark);
+            background: var(--white);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        /* ========== SCROLLBAR ========== */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--off-white); }
+        ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--primary-dark); }
+
+        /* ========== NAVBAR ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 18px 0;
+            transition: var(--transition);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 2px 40px rgba(0,0,0,0.06);
+            padding: 12px 0;
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            z-index: 1001;
+        }
+
+        .nav-logo-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .nav-logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled .nav-logo-text {
+            color: var(--dark);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: rgba(255,255,255,0.85);
+            font-weight: 500;
+            font-size: 0.92rem;
+            padding: 8px 18px;
+            border-radius: 8px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .navbar.scrolled .nav-links a {
+            color: var(--gray);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+            background: rgba(0,119,182,0.08);
+        }
+
+        .navbar.scrolled .nav-links a:hover,
+        .navbar.scrolled .nav-links a.active {
+            background: rgba(0,119,182,0.08);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            background: rgba(255,255,255,0.15);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .navbar.scrolled .lang-switch {
+            background: var(--off-white);
+            border-color: var(--light-gray);
+        }
+
+        .lang-btn {
+            padding: 6px 14px;
+            border: none;
+            background: transparent;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .navbar.scrolled .lang-btn {
+            color: var(--gray);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white !important;
+        }
+
+        .nav-cta {
+            padding: 10px 24px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white !important;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0,119,182,0.3);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(0,119,182,0.4);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+            padding: 5px;
+        }
+
+        .hamburger span {
+            width: 26px;
+            height: 2.5px;
+            background: var(--white);
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled .hamburger span {
+            background: var(--dark);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100vh;
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: right 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 999;
+        }
+
+        .mobile-menu.active {
+            right: 0;
+        }
+
+        .mobile-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 1.3rem;
+            font-weight: 600;
+            padding: 14px 30px;
+            border-radius: 12px;
+            transition: var(--transition);
+            transform: translateX(50px);
+            opacity: 0;
+        }
+
+        .mobile-menu.active a {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .mobile-menu a:nth-child(1) { transition-delay: 0.1s; }
+        .mobile-menu a:nth-child(2) { transition-delay: 0.15s; }
+        .mobile-menu a:nth-child(3) { transition-delay: 0.2s; }
+        .mobile-menu a:nth-child(4) { transition-delay: 0.25s; }
+        .mobile-menu a:nth-child(5) { transition-delay: 0.3s; }
+        .mobile-menu a:nth-child(6) { transition-delay: 0.35s; }
+        .mobile-menu a:nth-child(7) { transition-delay: 0.4s; }
+        .mobile-menu a:nth-child(8) { transition-delay: 0.45s; }
+
+        .mobile-menu a:hover {
+            color: var(--primary);
+            background: rgba(0,119,182,0.06);
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #023E8A 0%, #0077B6 40%, #00B4D8 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 900px;
+            height: 900px;
+            background: radial-gradient(circle, rgba(72,202,228,0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-40px) rotate(5deg); }
+        }
+
+        .hero-particles {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 50%;
+            animation: rise linear infinite;
+        }
+
+        @keyframes rise {
+            0% { transform: translateY(100vh) scale(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+        }
+
+        .hero-wave {
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            z-index: 2;
+        }
+
+        .hero-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 3;
+            width: 100%;
+        }
+
+        .hero-text {
+            color: white;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero-badge i {
+            color: var(--accent);
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 20px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-text h1 span {
+            background: linear-gradient(135deg, var(--accent), #90E0EF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            margin-bottom: 36px;
+            max-width: 500px;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn-primary {
+            padding: 16px 36px;
+            background: white;
+            color: var(--primary-dark);
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+        }
+
+        .btn-outline {
+            padding: 16px 36px;
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255,255,255,0.4);
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: rgba(255,255,255,0.7);
+            transform: translateY(-3px);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 50px;
+            animation: fadeInUp 0.8s ease 0.8s both;
+        }
+
+        .stat-item {
+            text-align: left;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            opacity: 0.75;
+            margin-top: 4px;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            width: 420px;
+            height: 420px;
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: morph 8s ease-in-out infinite;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            25% { border-radius: 58% 42% 75% 25% / 76% 46% 54% 24%; }
+            50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+            75% { border-radius: 33% 67% 58% 42% / 63% 68% 32% 37%; }
+        }
+
+        .hero-float-card {
+            position: absolute;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 16px 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            animation: floatCard 4s ease-in-out infinite;
+        }
+
+        .hero-float-card.card-1 {
+            top: 20px;
+            right: -20px;
+            animation-delay: 0s;
+        }
+
+        .hero-float-card.card-2 {
+            bottom: 40px;
+            left: -30px;
+            animation-delay: 2s;
+        }
+
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        .float-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+        }
+
+        .float-text strong {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--dark);
+        }
+
+        .float-text span {
+            font-size: 0.78rem;
+            color: var(--gray);
+        }
+
+        /* ========== SECTIONS ========== */
+        .section {
+            padding: 100px 0;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0,119,182,0.06);
+            color: var(--primary);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .section-subtitle {
+            font-size: 1.05rem;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ========== ABOUT ========== */
+        .about { background: var(--off-white); }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-image-section {
+            position: relative;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-image-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            padding: 24px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,119,182,0.3);
+        }
+
+        .about-image-badge .badge-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .about-image-badge .badge-text {
+            font-size: 0.82rem;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+
+        .about-content .section-tag { margin-bottom: 16px; }
+
+        .about-content .section-title {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .about-text {
+            font-size: 1.02rem;
+            color: var(--gray);
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 36px;
+        }
+
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            background: white;
+            border-radius: var(--radius-sm);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+        }
+
+        .about-feature i {
+            color: var(--primary);
+            font-size: 1.1rem;
+            width: 24px;
+            text-align: center;
+        }
+
+        .about-feature span {
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* ========== SERVICES ========== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 36px 28px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--light-gray);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .service-icon {
+            width: 72px;
+            height: 72px;
+            background: linear-gradient(135deg, rgba(0,119,182,0.08), rgba(0,180,216,0.08));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .service-card h3 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .service-card p {
+            font-size: 0.88rem;
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        /* ========== GALLERY ========== */
+        .gallery { background: var(--off-white); }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 240px);
+            gap: 16px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .gallery-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(2,62,138,0.7) 0%, transparent 60%);
+            display: flex;
+            align-items: flex-end;
+            padding: 24px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay span {
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        /* ========== WORKING HOURS ========== */
+        .hours-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .hours-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--light-gray);
+        }
+
+        .hours-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 24px;
+            color: var(--dark);
+        }
+
+        .hours-table {
+            width: 100%;
+        }
+
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .hours-row:last-child {
+            border-bottom: none;
+        }
+
+        .hours-day {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+        }
+
+        .hours-day i {
+            color: var(--primary);
+            width: 20px;
+        }
+
+        .hours-time {
+            font-weight: 600;
+            color: var(--primary-dark);
+            font-size: 0.92rem;
+        }
+
+        .hours-time.closed {
+            color: #DC3545;
+        }
+
+        .hours-note {
+            margin-top: 20px;
+            padding: 16px;
+            background: rgba(0,119,182,0.04);
+            border-radius: var(--radius-sm);
+            border-left: 3px solid var(--primary);
+            font-size: 0.88rem;
+            color: var(--gray);
+        }
+
+        .hours-info {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .hours-info-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--light-gray);
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .hours-info-icon {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .hours-info-text h4 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .hours-info-text p {
+            font-size: 0.9rem;
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        /* ========== CONTACT ========== */
+        .contact { background: var(--off-white); }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-form-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 44px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+
+        .contact-form-card > p {
+            color: var(--gray);
+            margin-bottom: 30px;
+            font-size: 0.92rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.88rem;
+            margin-bottom: 8px;
+            color: var(--dark);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--radius-sm);
+            font-size: 0.95rem;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition);
+            background: var(--off-white);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(0,119,182,0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(0,119,182,0.3);
+        }
+
+        .contact-info-side {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-info-item {
+            background: white;
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            transition: var(--transition);
+        }
+
+        .contact-info-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-info-icon {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, rgba(0,119,182,0.08), rgba(0,180,216,0.08));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-info-text h4 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .contact-info-text p {
+            font-size: 0.88rem;
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        .contact-info-text a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .map-container {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 280px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: var(--dark);
+            color: rgba(255,255,255,0.7);
+            padding: 64px 0 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 48px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-brand .nav-logo-text {
+            color: white;
+            font-size: 1.3rem;
+            display: block;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.6);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .footer-col h4 {
+            color: white;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: rgba(255,255,255,0.55);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--accent);
+            transform: translateX(4px);
+        }
+
+        .footer-bottom {
+            padding: 24px 0;
+            text-align: center;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        /* ========== SCROLL TO TOP ========== */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 900;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0,119,182,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0,119,182,0.4);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 1024px) {
+            .hero-content { grid-template-columns: 1fr; text-align: center; }
+            .hero-visual { display: none; }
+            .hero-text p { margin: 0 auto 36px; }
+            .hero-buttons { justify-content: center; }
+            .hero-stats { justify-content: center; }
+            .about-grid { grid-template-columns: 1fr; gap: 40px; }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+            .gallery-item:nth-child(1) { grid-column: span 2; }
+            .hours-wrapper { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links, .nav-cta, .lang-switch { display: none; }
+            .hamburger { display: flex; }
+            .services-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+            .gallery-item:nth-child(1) { grid-column: span 2; }
+            .hero-text h1 { font-size: 2.2rem; }
+            .hero-stats { gap: 24px; }
+            .about-features { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .contact-form-card { padding: 28px; }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .gallery-item:nth-child(1) { grid-column: span 1; grid-row: span 1; }
+            .hero-stats { flex-direction: column; gap: 16px; }
+            .hero-buttons { flex-direction: column; align-items: center; }
+            .section { padding: 60px 0; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+            <div class="nav-logo-icon"><i class="fas fa-tooth"></i></div>
+            <span class="nav-logo-text">Ersin Dent</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#hero" data-tr="Ana Sayfa" data-en="Home" class="active">Ana Sayfa</a></li>
+            <li><a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+            <li><a href="#services" data-tr="Hizmetler" data-en="Services">Hizmetler</a></li>
+            <li><a href="#gallery" data-tr="Galeri" data-en="Gallery">Galeri</a></li>
+            <li><a href="#hours" data-tr="Saatler" data-en="Hours">Saatler</a></li>
+            <li><a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div class="lang-switch">
+                <button class="lang-btn active" data-lang="tr">TR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <a href="#contact" class="nav-cta" data-tr="Randevu Al" data-en="Book Now">Randevu Al</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#hero" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+    <a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a>
+    <a href="#services" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+    <a href="#gallery" data-tr="Galeri" data-en="Gallery">Galeri</a>
+    <a href="#hours" data-tr="Saatler" data-en="Hours">Saatler</a>
+    <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
+    <div class="lang-switch" style="margin-top:20px;">
+        <button class="lang-btn active" data-lang="tr">TR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+        <div class="hero-text">
+            <div class="hero-badge">
+                <i class="fas fa-shield-halved"></i>
+                <span data-tr="Erdemli'nin Güvenilir Diş Kliniği" data-en="Erdemli's Trusted Dental Clinic">Erdemli'nin Güvenilir Diş Kliniği</span>
+            </div>
+            <h1 data-tr="Gülüşünüzü <span>Geliştirelim</span>" data-en="Let's <span>Enhance</span> Your Smile">Gülüşünüzü <span>Geliştirelim</span></h1>
+            <p data-tr="Diş Hekimi Hasan Töre ERSİN liderliğinde, modern teknoloji ve uzman kadromuzla sağlığınıza kavuşmanızı sağlıyoruz. Ersin Dent olarak en yüksek standartlarda hizmet sunuyoruz." data-en="Led by Dr. Hasan Töre ERSİN, we provide top-quality dental care with modern technology and expert staff. At Ersin Dent, we deliver services at the highest standards.">Diş Hekimi Hasan Töre ERSİN liderliğinde, modern teknoloji ve uzman kadromuzla sağlığınıza kavuşmanızı sağlıyoruz. Ersin Dent olarak en yüksek standartlarda hizmet sunuyoruz.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary" data-tr="Randevu Al" data-en="Book Appointment">Randevu Al <i class="fas fa-arrow-right"></i></a>
+                <a href="#services" class="btn-outline" data-tr="Hizmetlerimiz" data-en="Our Services">Hizmetlerimiz <i class="fas fa-chevron-down"></i></a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label" data-tr="Yıllık Deneyim" data-en="Years Experience">Yıllık Deneyim</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label" data-tr="Mutlu Hasta" data-en="Happy Patients">Mutlu Hasta</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label" data-tr="Başarı Oranı" data-en="Success Rate">Başarı Oranı</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-image-wrapper">
+                <img src="images/1.jpg" alt="Ersin Dent Klinik">
+                <div class="hero-float-card card-1">
+                    <div class="float-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="float-text">
+                        <strong data-tr="Sertifikalı Uzman" data-en="Certified Expert">Sertifikalı Uzman</strong>
+                        <span data-tr="Alanında Uzman" data-en="Field Expert">Alanında Uzman</span>
+                    </div>
+                </div>
+                <div class="hero-float-card card-2">
+                    <div class="float-icon"><i class="fas fa-star"></i></div>
+                    <div class="float-text">
+                        <strong data-tr="5/5 Puan" data-en="5/5 Rating">5/5 Puan</strong>
+                        <span data-tr="Hasta Memnuniyeti" data-en="Patient Satisfaction">Hasta Memnuniyeti</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-wave">
+        <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0,80 C360,120 720,40 1080,80 C1260,100 1380,60 1440,80 L1440,120 L0,120 Z" fill="#F8F9FA"/>
+        </svg>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-image-section" data-aos="fade-right" data-aos-duration="800">
+                <img src="images/2.jpg" alt="Dr. Hasan Töre ERSİN" class="about-image">
+                <div class="about-image-badge">
+                    <div class="badge-number">15+</div>
+                    <div class="badge-text" data-tr="Yıllık<br>Tecrübe" data-en="Years<br>Experience">Yıllık<br>Tecrübe</div>
+                </div>
+            </div>
+            <div class="about-content" data-aos="fade-left" data-aos-duration="800">
+                <div class="section-tag"><i class="fas fa-user-doctor"></i> <span data-tr="Hakkımızda" data-en="About Us">Hakkımızda</span></div>
+                <h2 class="section-title" data-tr="Diş Hekimi Hasan Töre ERSİN" data-en="Dr. Hasan Töre ERSİN">Diş Hekimi Hasan Töre ERSİN</h2>
+                <p class="about-text" data-tr="Ersin Dent olarak, hastalarımıza en yüksek kalitede diş hekimliği hizmeti sunmayı ilke edindik. Modern kliniğimizde son teknoloji cihazlarla, hijyenik ortamda ve hasta memnuniyetini ön planda tutarak hizmet vermekteyiz." data-en="As Ersin Dent, we are committed to providing the highest quality dental services. In our modern clinic, we serve with state-of-the-art equipment, in a hygienic environment, and with a focus on patient satisfaction.">Ersin Dent olarak, hastalarımıza en yüksek kalitede diş hekimliği hizmeti sunmayı ilke edindik. Modern kliniğimizde son teknoloji cihazlarla, hijyenik ortamda ve hasta memnuniyetini ön planda tutarak hizmet vermekteyiz.</p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-tr="Modern Ekipman" data-en="Modern Equipment">Modern Ekipman</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-tr="Sterilizasyon" data-en="Sterilization">Sterilizasyon</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-tr="Uzman Kadro" data-en="Expert Staff">Uzman Kadro</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-tr="Hasta Memnuniyeti" data-en="Patient Satisfaction">Hasta Memnuniyeti</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-tr="Uygun Fiyat" data-en="Affordable Price">Uygun Fiyat</span>
+                    </div>
+                    <div class="about-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-tr="Konforlu Ortam" data-en="Comfortable Environment">Konforlu Ortam</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn-primary" style="background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: white;" data-tr="İletişime Geçin" data-en="Get in Touch">İletişime Geçin <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-tag"><i class="fas fa-stethoscope"></i> <span data-tr="Hizmetlerimiz" data-en="Our Services">Hizmetlerimiz</span></div>
+            <h2 class="section-title" data-tr="Kapsamlı Diş Hekimliği Hizmetleri" data-en="Comprehensive Dental Services">Kapsamlı Diş Hekimliği Hizmetleri</h2>
+            <p class="section-subtitle" data-tr="Ağız ve diş sağlığınız için ihtiyacınız olan tüm hizmetleri profesyonel ekibimizle sunuyoruz." data-en="We provide all the services you need for your oral and dental health with our professional team.">Ağız ve diş sağlığınız için ihtiyacınız olan tüm hizmetleri profesyonel ekibimizle sunuyoruz.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="service-icon"><i class="fas fa-teeth"></i></div>
+                <h3 data-tr="İmplant" data-en="Implant">İmplant</h3>
+                <p data-tr="Eksik dişleriniz için kalıcı, doğal görünümlü implant çözümleri sunuyoruz." data-en="We offer permanent, natural-looking implant solutions for your missing teeth.">Eksik dişleriniz için kalıcı, doğal görünümlü implant çözümleri sunuyoruz.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                <h3 data-tr="Diş Beyazlatma" data-en="Teeth Whitening">Diş Beyazlatma</h3>
+                <p data-tr="Profesyonel beyazlatma ile parlak ve çekici bir gülüşe kavuşun." data-en="Achieve a bright and attractive smile with professional whitening.">Profesyonel beyazlatma ile parlak ve çekici bir gülüşe kavuşun.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon"><i class="fas fa-teeth-open"></i></div>
+                <h3 data-tr="Ortodonti" data-en="Orthodontics">Ortodonti</h3>
+                <p data-tr="Düzgün dişler ve mükemmel ısırma için modern ortodontik tedaviler." data-en="Modern orthodontic treatments for straight teeth and perfect bite.">Düzgün dişler ve mükemmel ısırma için modern ortodontik tedaviler.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon"><i class="fas fa-syringe"></i></div>
+                <h3 data-tr="Kanal Tedavisi" data-en="Root Canal">Kanal Tedavisi</h3>
+                <p data-tr="Ağrısız ve başarılı kanal tedavisi ile dişlerinizi kurtarın." data-en="Save your teeth with painless and successful root canal treatment.">Ağrısız ve başarılı kanal tedavisi ile dişlerinizi kurtarın.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="service-icon"><i class="fas fa-tooth"></i></div>
+                <h3 data-tr="Protez" data-en="Prosthesis">Protez</h3>
+                <p data-tr="Hareketli ve sabit protez çözümleriyle doğal gülüşünüzü geri kazanın." data-en="Restore your natural smile with removable and fixed prosthesis solutions.">Hareketli ve sabit protez çözümleriyle doğal gülüşünüzü geri kazanın.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon"><i class="fas fa-fill-drip"></i></div>
+                <h3 data-tr="Dolgu" data-en="Filling">Dolgu</h3>
+                <p data-tr="Estetik ve dayanıklı dolgu tedavileri ile dişlerinizi koruyun." data-en="Protect your teeth with aesthetic and durable filling treatments.">Estetik ve dayanıklı dolgu tedavileri ile dişlerinizi koruyun.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon"><i class="fas fa-bone"></i></div>
+                <h3 data-tr="Çene Cerrahisi" data-en="Jaw Surgery">Çene Cerrahisi</h3>
+                <p data-tr="Uzman cerrahlarımızla güvenli ve başarılı çene cerrahisi." data-en="Safe and successful jaw surgery with our expert surgeons.">Uzman cerrahlarımızla güvenli ve başarılı çene cerrahisi.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon"><i class="fas fa-child"></i></div>
+                <h3 data-tr="Pedodonti" data-en="Pedodontics">Pedodonti</h3>
+                <p data-tr="Çocuklarınız için özel, nazik ve eğlenceli diş hekimliği." data-en="Special, gentle and fun dentistry for your children.">Çocuklarınız için özel, nazik ve eğlenceli diş hekimliği.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-tag"><i class="fas fa-images"></i> <span data-tr="Galeri" data-en="Gallery">Galeri</span></div>
+            <h2 class="section-title" data-tr="Kliniğimizden Kareler" data-en="Moments from Our Clinic">Kliniğimizden Kareler</h2>
+            <p class="section-subtitle" data-tr="Modern ve hijyenik klinik ortamımızı keşfedin." data-en="Discover our modern and hygienic clinic environment.">Modern ve hijyenik klinik ortamımızı keşfedin.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="0">
+                <img src="images/1.jpg" alt="Klinik Görseli 1" loading="lazy">
+                <div class="gallery-overlay"><span data-tr="Klinik Ortamı" data-en="Clinic Environment">Klinik Ortamı</span></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                <img src="images/3.jpg" alt="Klinik Görseli 2" loading="lazy">
+                <div class="gallery-overlay"><span data-tr="Tedavi Odası" data-en="Treatment Room">Tedavi Odası</span></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                <img src="images/4.jpg" alt="Klinik Görseli 3" loading="lazy">
+                <div class="gallery-overlay"><span data-tr="Modern Ekipman" data-en="Modern Equipment">Modern Ekipman</span></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                <img src="images/5.jpg" alt="Klinik Görseli 4" loading="lazy">
+                <div class="gallery-overlay"><span data-tr="Hasta Memnuniyeti" data-en="Patient Satisfaction">Hasta Memnuniyeti</span></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                <img src="images/6.jpg" alt="Klinik Görseli 5" loading="lazy">
+                <div class="gallery-overlay"><span data-tr="Klinik içi" data-en="Inside Clinic">Klinik içi</span></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <img src="images/7.jpg" alt="Klinik Görseli 6" loading="lazy">
+                <div class="gallery-overlay"><span data-tr="Detay" data-en="Detail">Detay</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WORKING HOURS -->
+<section class="section hours" id="hours">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-tag"><i class="fas fa-clock"></i> <span data-tr="Çalışma Saatleri" data-en="Working Hours">Çalışma Saatleri</span></div>
+            <h2 class="section-title" data-tr="Ziyaret Saatlerimiz" data-en="Our Visiting Hours">Ziyaret Saatlerimiz</h2>
+            <p class="section-subtitle" data-tr="Size en uygun zamanda bizi ziyaret edebilirsiniz." data-en="You can visit us at the most convenient time for you.">Size en uygun zamanda bizi ziyaret edebilirsiniz.</p>
+        </div>
+        <div class="hours-wrapper">
+            <div class="hours-card" data-aos="fade-right" data-aos-duration="800">
+                <h3 data-tr="Haftalık Program" data-en="Weekly Schedule">Haftalık Program</h3>
+                <div class="hours-table">
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-day"></i> <span data-tr="Pazartesi" data-en="Monday">Pazartesi</span></div>
+                        <div class="hours-time">08:00 - 19:00</div>
+                    </div>
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-day"></i> <span data-tr="Salı" data-en="Tuesday">Salı</span></div>
+                        <div class="hours-time">08:00 - 19:00</div>
+                    </div>
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-day"></i> <span data-tr="Çarşamba" data-en="Wednesday">Çarşamba</span></div>
+                        <div class="hours-time">08:00 - 19:00</div>
+                    </div>
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-day"></i> <span data-tr="Perşembe" data-en="Thursday">Perşembe</span></div>
+                        <div class="hours-time">08:00 - 19:00</div>
+                    </div>
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-day"></i> <span data-tr="Cuma" data-en="Friday">Cuma</span></div>
+                        <div class="hours-time">08:00 - 19:00</div>
+                    </div>
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-day"></i> <span data-tr="Cumartesi" data-en="Saturday">Cumartesi</span></div>
+                        <div class="hours-time">08:00 - 19:00</div>
+                    </div>
+                    <div class="hours-row">
+                        <div class="hours-day"><i class="fas fa-calendar-xmark"></i> <span data-tr="Pazar" data-en="Sunday">Pazar</span></div>
+                        <div class="hours-time closed" data-tr="Kapalı" data-en="Closed">Kapalı</div>
+                    </div>
+                </div>
+                <div class="hours-note">
+                    <i class="fas fa-circle-info"></i>
+                    <span data-tr="Çalışma saatleri farklı olabilir. Resmi tatil günlerinde kliniğimiz kapalıdır. Lütfen randevu alarak ziyaret ediniz." data-en="Working hours may vary. Our clinic is closed on public holidays. Please visit by appointment.">Çalışma saatleri farklı olabilir. Resmi tatil günlerinde kliniğimiz kapalıdır. Lütfen randevu alarak ziyaret ediniz.</span>
+                </div>
+            </div>
+            <div class="hours-info" data-aos="fade-left" data-aos-duration="800">
+                <div class="hours-info-card">
+                    <div class="hours-info-icon"><i class="fas fa-phone"></i></div>
+                    <div class="hours-info-text">
+                        <h4 data-tr="Bizi Arayın" data-en="Call Us">Bizi Arayın</h4>
+                        <p><a href="tel:+905332781633">0533 278 16 33</a></p>
+                    </div>
+                </div>
+                <div class="hours-info-card">
+                    <div class="hours-info-icon"><i class="fas fa-location-dot"></i></div>
+                    <div class="hours-info-text">
+                        <h4 data-tr="Adresimiz" data-en="Our Address">Adresimiz</h4>
+                        <p data-tr="Alata, Alparslan Türkeş Blv. No:272 / B, 33730 Erdemli/Mersin" data-en="Alata, Alparslan Türkeş Blvd. No:272 / B, 33730 Erdemli/Mersin">Alata, Alparslan Türkeş Blv. No:272 / B, 33730 Erdemli/Mersin</p>
+                    </div>
+                </div>
+                <div class="hours-info-card">
+                    <div class="hours-info-icon"><i class="fas fa-map-location-dot"></i></div>
+                    <div class="hours-info-text">
+                        <h4 data-tr="Yol Tarifi" data-en="Directions">Yol Tarifi</h4>
+                        <p><a href="https://maps.app.goo.gl/spRhEZsNpCpiUSzJ9" target="_blank" data-tr="Google Maps'te Görüntüle" data-en="View on Google Maps">Google Maps'te Görüntüle <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i></a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <div class="section-tag"><i class="fas fa-envelope"></i> <span data-tr="İletişim" data-en="Contact">İletişim</span></div>
+            <h2 class="section-title" data-tr="Bizimle İletişime Geçin" data-en="Get in Touch with Us">Bizimle İletişime Geçin</h2>
+            <p class="section-subtitle" data-tr="Randevu almak veya bilgi almak için bize ulaşın." data-en="Reach out to us for appointments or information.">Randevu almak veya bilgi almak için bize ulaşın.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-form-card" data-aos="fade-right" data-aos-duration="800">
+                <h3 data-tr="Randevu Formu" data-en="Appointment Form">Randevu Formu</h3>
+                <p data-tr="Aşağıdaki formu doldurarak size en kısa sürede dönüş yapalım." data-en="Fill out the form below and we'll get back to you as soon as possible.">Aşağıdaki formu doldurarak size en kısa sürede dönüş yapalım.</p>
+                <form id="appointmentForm" onsubmit="handleSubmit(event)">
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                        <div class="form-group">
+                            <label data-tr="Adınız" data-en="Your Name">Adınız</label>
+                            <input type="text" required placeholder="" data-tr-placeholder="Adınızı girin" data-en-placeholder="Enter your name" placeholder="Adınızı girin">
+                        </div>
+                        <div class="form-group">
+                            <label data-tr="Soyadınız" data-en="Your Surname">Soyadınız</label>
+                            <input type="text" required placeholder="" data-tr-placeholder="Soyadınızı girin" data-en-placeholder="Enter your surname" placeholder="Soyadınızı girin">
+                        </div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                        <div class="form-group">
+                            <label data-tr="Telefon" data-en="Phone">Telefon</label>
+                            <input type="tel" required placeholder="" data-tr-placeholder="05XX XXX XX XX" data-en-placeholder="05XX XXX XX XX" placeholder="05XX XXX XX XX">
+                        </div>
+                        <div class="form-group">
+                            <label data-tr="E-posta" data-en="Email">E-posta</label>
+                            <input type="email" placeholder="" data-tr-placeholder="ornek@email.com" data-en-placeholder="example@email.com" placeholder="ornek@email.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label data-tr="Hizmet Seçimi" data-en="Service Selection">Hizmet Seçimi</label>
+                        <select required>
+                            <option value="" data-tr="Hizmet seçiniz..." data-en="Select a service...">Hizmet seçiniz...</option>
+                            <option value="implant" data-tr="İmplant" data-en="Implant">İmplant</option>
+                            <option value="whitening" data-tr="Diş Beyazlatma" data-en="Teeth Whitening">Diş Beyazlatma</option>
+                            <option value="orthodontics" data-tr="Ortodonti" data-en="Orthodontics">Ortodonti</option>
+                            <option value="rootcanal" data-tr="Kanal Tedavisi" data-en="Root Canal">Kanal Tedavisi</option>
+                            <option value="prosthesis" data-tr="Protez" data-en="Prosthesis">Protez</option>
+                            <option value="filling" data-tr="Dolgu" data-en="Filling">Dolgu</option>
+                            <option value="surgery" data-tr="Çene Cerrahisi" data-en="Jaw Surgery">Çene Cerrahisi</option>
+                            <option value="pedodontics" data-tr="Pedodonti" data-en="Pedodontics">Pedodonti</option>
+                            <option value="other" data-tr="Diğer" data-en="Other">Diğer</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
+                        <textarea placeholder="" data-tr-placeholder="Mesajınızı yazın..." data-en-placeholder="Write your message..." placeholder="Mesajınızı yazın..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit" data-tr="Randevu Talep Et" data-en="Request Appointment">Randevu Talep Et <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+            <div class="contact-info-side" data-aos="fade-left" data-aos-duration="800">
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-info-text">
+                        <h4 data-tr="Telefon" data-en="Phone">Telefon</h4>
+                        <p><a href="tel:+905332781633">0533 278 16 33</a></p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-location-dot"></i></div>
+                    <div class="contact-info-text">
+                        <h4 data-tr="Adres" data-en="Address">Adres</h4>
+                        <p data-tr="Alata, Alparslan Türkeş Blv. No:272 / B, 33730 Erdemli/Mersin" data-en="Alata, Alparslan Türkeş Blvd. No:272 / B, 33730 Erdemli/Mersin">Alata, Alparslan Türkeş Blv. No:272 / B, 33730 Erdemli/Mersin</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+                    <div class="contact-info-text">
+                        <h4 data-tr="Çalışma Saatleri" data-en="Working Hours">Çalışma Saatleri</h4>
+                        <p data-tr="Pzt-Cmt: 08:00 - 19:00 | Pazar: Kapalı" data-en="Mon-Sat: 08:00 - 19:00 | Sunday: Closed">Pzt-Cmt: 08:00 - 19:00 | Pazar: Kapalı</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3202.77988715475!2d34.3136201!3d36.60761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d863bc0518ed93%3A0x395024871c5ef16b!2sErsin%20Dent%20-%20Di%C5%9F%20Hekimi%20Hasan%20T%C3%B6re%20ERS%C4%B0N!5e0!3m2!1str!2str!4v1783945760112!5m2!1str!2str" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text" style="font-family:'Playfair Display',serif;">Ersin Dent</span>
+                <p data-tr="Diş Hekimi Hasan Töre ERSİN liderliğinde, Erdemli'de profesyonel diş hekimliği hizmetleri sunuyoruz." data-en="Led by Dr. Hasan Töre ERSİN, we provide professional dental services in Erdemli.">Diş Hekimi Hasan Töre ERSİN liderliğinde, Erdemli'de profesyonel diş hekimliği hizmetleri sunuyoruz.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 data-tr="Hızlı Linkler" data-en="Quick Links">Hızlı Linkler</h4>
+                <ul>
+                    <li><a href="#hero" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                    <li><a href="#about" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+                    <li><a href="#services" data-tr="Hizmetler" data-en="Services">Hizmetler</a></li>
+                    <li><a href="#gallery" data-tr="Galeri" data-en="Gallery">Galeri</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-tr="Hizmetler" data-en="Services">Hizmetler</h4>
+                <ul>
+                    <li><a href="#services" data-tr="İmplant" data-en="Implant">İmplant</a></li>
+                    <li><a href="#services" data-tr="Diş Beyazlatma" data-en="Teeth Whitening">Diş Beyazlatma</a></li>
+                    <li><a href="#services" data-tr="Ortodonti" data-en="Orthodontics">Ortodonti</a></li>
+                    <li><a href="#services" data-tr="Kanal Tedavisi" data-en="Root Canal">Kanal Tedavisi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-tr="İletişim" data-en="Contact">İletişim</h4>
+                <ul>
+                    <li><a href="tel:+905332781633"><i class="fas fa-phone"></i> 0533 278 16 33</a></li>
+                    <li><a href="https://maps.app.goo.gl/spRhEZsNpCpiUSzJ9" target="_blank"><i class="fas fa-location-dot"></i> <span data-tr="Erdemli/Mersin" data-en="Erdemli/Mersin">Erdemli/Mersin</span></a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> info@ersindent.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ersin Dent. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
+        </div>
+    </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" aria-label="Yukarı çık">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    // AOS Init
+    AOS.init({
+        duration: 800,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 80
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    const scrollTopBtn = document.getElementById('scrollTop');
+
+    window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        navbar.classList.toggle('scrolled', y > 60);
+        scrollTopBtn.classList.toggle('visible', y > 500);
+    });
+
+    // Scroll to top
+    scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a:not(.lang-btn)');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const top = section.offsetTop - 120;
+            if (scrollY >= top) current = section.getAttribute('id');
+        });
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+        });
+    });
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+        document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // Language switch
+    const langBtns = document.querySelectorAll('.lang-btn');
+    let currentLang = localStorage.getItem('lang') || 'tr';
+
+    function setLang(lang) {
+        currentLang = lang;
+        localStorage.setItem('lang', lang);
+
+        document.querySelectorAll('[data-tr]').forEach(el => {
+            const key = lang === 'tr' ? 'data-tr' : 'data-en';
+            if (el.hasAttribute(key)) {
+                if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                    // handled by placeholder
+                } else if (el.tagName === 'OPTION') {
+                    el.textContent = el.getAttribute(key);
+                } else {
+                    el.innerHTML = el.getAttribute(key);
+                }
+            }
+        });
+
+        document.querySelectorAll('[data-tr-placeholder]').forEach(el => {
+            const key = lang === 'tr' ? 'data-tr-placeholder' : 'data-en-placeholder';
+            el.placeholder = el.getAttribute(key) || '';
+        });
+
+        langBtns.forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+
+        document.documentElement.lang = lang;
+    }
+
+    langBtns.forEach(btn => {
+        btn.addEventListener('click', () => setLang(btn.dataset.lang));
+    });
+
+    setLang(currentLang);
+
+    // Hero particles
+    const particlesContainer = document.getElementById('particles');
+    for (let i = 0; i < 30; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        p.style.left = Math.random() * 100 + '%';
+        p.style.width = p.style.height = (Math.random() * 6 + 2) + 'px';
+        p.style.animationDuration = (Math.random() * 12 + 8) + 's';
+        p.style.animationDelay = (Math.random() * 10) + 's';
+        particlesContainer.appendChild(p);
+    }
+
+    // Form submit handler
+    function handleSubmit(e) {
+        e.preventDefault();
+        const btn = e.target.querySelector('.form-submit');
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check"></i> ' + (currentLang === 'tr' ? 'Talebiniz Alındı!' : 'Request Received!');
+        btn.style.background = 'linear-gradient(135deg, #28a745, #20c997)';
+        setTimeout(() => {
+            btn.innerHTML = orig;
+            btn.style.background = '';
+            e.target.reset();
+        }, 3000);
+    }
+
+    // Smooth parallax on hero
+    window.addEventListener('scroll', () => {
+        const hero = document.querySelector('.hero');
+        if (hero) {
+            const y = window.scrollY;
+            hero.style.backgroundPositionY = y * 0.3 + 'px';
+        }
+    });
+
+    // Counter animation
+    const counters = document.querySelectorAll('.stat-number');
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const el = entry.target;
+                const text = el.textContent;
+                const match = text.match(/(\d+)/);
+                if (match) {
+                    const target = parseInt(match[0]);
+                    const suffix = text.replace(match[0], '');
+                    let current = 0;
+                    const step = Math.ceil(target / 60);
+                    const timer = setInterval(() => {
+                        current += step;
+                        if (current >= target) {
+                            current = target;
+                            clearInterval(timer);
+                        }
+                        el.textContent = current + suffix;
+                    }, 25);
+                }
+                counterObserver.unobserve(el);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    counters.forEach(c => counterObserver.observe(c));
+</script>
+</body>
+</html>
